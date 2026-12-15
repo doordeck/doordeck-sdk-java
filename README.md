@@ -1,16 +1,17 @@
+> **Deprecated: this SDK is no longer maintained.**
+>
+> It relies on TLS certificate pinning, so it will stop connecting to Doordeck once Doordeck's
+> certificates change. Please migrate:
+>
+> - **Without UI:** the [Doordeck Headless SDK](https://github.com/doordeck/doordeck-headless-sdk)
+>   (Maven Central `com.doordeck.headless.sdk:doordeck-sdk`, version 2.16.0 or later), available now.
+> - **With UI:** a new Android UI SDK built on the Headless SDK is being published as the
+>   replacement for this one.
+
 Doordeck SDK
 ============
 
 The official Doordeck SDK for Android
-
-> ## ⚠️ End of Life
->
-> **This SDK is end of life and is no longer actively maintained.**
->
-> New and existing integrations should migrate to the
-> [**Doordeck Headless SDK**](https://github.com/doordeck/doordeck-headless-sdk/), which is the
-> actively supported, cross-platform replacement. See the migration note in
-> [Breaking Changes in v3.0.0](#️-breaking-changes-in-v300) below.
 
 ### What Is This?
 
